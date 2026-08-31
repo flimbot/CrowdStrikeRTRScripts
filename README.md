@@ -13,7 +13,7 @@ An upshot of the code:
 * Temporary path is set to c:\windows\temp\collect-user-information\ because couldn't get the output path from CrowdStrike Fusion to then download
 * Collects:
   * Script variables and environment variables, noting this is collected as SYSTEM
-  * Screenshots of all monitors, noting that 2k and 4k screens mess with this. The work around to execute as a user creates a scheduled task and runs in the users context. That will look bad if you are not aware of it.
+  * Screenshots of all monitors, noting that 2k and 4k screens mess with this. The work around to execute as a user creates a scheduled task and runs in the users context. That will look bad if you are not aware of it. The hidden task minimises all windows before capturing so the PowerShell window is not included in the screenshots.
   * Open TCP connections
   * PowerShell history
   * DNS cache
